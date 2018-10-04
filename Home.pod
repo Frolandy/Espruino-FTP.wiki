@@ -19,7 +19,7 @@ This is Ftp library for Espruino js microcontroller.
 
 =head2 Setup FTP:
 
-When the wait time ends, the socket is closed
+When the wait time ends, the socket is closed. Timeout in ms.
  
   var timeout = 60000
   const ftp = require("FTP").connect(configuration, timeout);
