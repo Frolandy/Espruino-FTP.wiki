@@ -1,0 +1,31 @@
+=head1 Welcome to the Espruino-FTP wiki!
+
+This is Ftp library for Espruino js microcontroller.
+
+=head2 Configuration: 
+
+  const ftpConfig = {
+
+      ip: "127.0.0.1",
+      port: 4321,
+      user: "user",
+      password: "password",
+      fileName: "/dir/base",
+      format: ".extension"
+
+  };
+
+  configuration = require("config").setup(ftpConfig);
+
+=head2 Setup FTP:
+
+When the wait time ends, the socket is closed
+ 
+  var timeout = 60000
+  const ftp = require("FTP").connect(configuration, timeout);
+
+=head2 Send file to FTP server:
+
+For each data transfer, the library creates a new socket
+
+  ftp.sendMessage(data);
