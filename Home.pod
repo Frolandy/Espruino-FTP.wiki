@@ -26,6 +26,6 @@ When the wait time ends, the socket is closed. Timeout in ms.
 
 =head2 Send file to FTP server:
 
-For each data transfer, the library creates a new socket
+For each data transfer, the library creates a new socket.
 
   ftp.sendMessage(data);
